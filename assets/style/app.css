@@ -1,0 +1,46 @@
+body {
+    background: linear-gradient(
+        135deg,
+        #0f172a 0%,
+        #1e3a8a 50%,
+        #38bdf8 100%
+    );
+}
+.profile {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 40px;
+}
+
+.profileimage{
+    width: 100%;
+    height: auto;
+}
+.profile h2,
+.profile h4 {
+    color: black;
+    text-align: center;
+}
+
+.BIODATA {
+    background-color: #ffff;
+}
+
+.dokumentasi{
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.dokumentasi h1{
+    font-size: 50px;
+    font-weight: bold;
+}
+.dokumentasi{
+    margin-top: 50px;
+}
+.BIODATA {
+    background-color: #fff;
+    padding-bottom: 100px;
+}
